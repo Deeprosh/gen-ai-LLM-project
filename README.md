@@ -16,7 +16,6 @@ model runs entirely on your own machine.
 
 - Linux (or macOS / WSL2 on Windows)
 - Python 3.10+
-- [Docker](https://docs.docker.com/engine/install/) (only needed to build the generated Dockerfile)
 
 ---
 
@@ -105,23 +104,3 @@ curl http://localhost:5000/health
 # {"status": "healthy"}
 ```
 
----
-
-## Project structure
-
-```
-.
-├── app.py                    # Sample Flask application to be containerized
-├── requirements.txt          # Python dependencies (flask + requests)
-├── generate_dockerfile.py    # The automation script (calls Ollama)
-└── README.md
-```
-
-## Troubleshooting
-
-| Problem | Fix |
-| --- | --- |
-| `Could not connect to Ollama` | Run `ollama serve` in a separate terminal first. |
-| `model not found` | Run `ollama pull llama3.2:1b` before executing the script. |
-| Generated file is not a valid Dockerfile | Just re-run `python3 generate_dockerfile.py` — LLM output can vary slightly between runs. |
-| `venv` cannot be created | Install it with `sudo apt install python3-venv`. |
