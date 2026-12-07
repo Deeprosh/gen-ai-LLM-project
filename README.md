@@ -1,7 +1,7 @@
 # Automated Dockerfile Generation with Ollama + Python
 
 This project uses a **local Ollama LLM** (`llama3.2:1b`) to automatically generate a
-`Dockerfile` for a Python Flask application. No API keys, no cloud services — the
+`Dockerfile` for a Python application. No API keys, no cloud services — the
 model runs entirely on your own machine.
 
 ## How it works
